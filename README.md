@@ -56,7 +56,7 @@
 
 ### :tv: Android TV
 
-* [Kodi TV](https://github.com/xbmc/xbmc) ⭐ 21,564 | 🐛 632 | 🌐 C++ | 📅 2026-11-29
+* [Kodi TV](https://github.com/xbmc/xbmc) ⭐ 21,577 | 🐛 652 | 🌐 C++ | 📅 2026-11-29
 
   * Kodi is an award-winning free and open source home theater/media center software and entertainment hub for digital media. With its beautiful interface and powerful skinning engine, it's available for Android, BSD, Linux, macOS, iOS, tvOS and Windows.
 
@@ -150,39 +150,39 @@
 
 ### :iphone: Communication
 
-* [Telegram](https://github.com/DrKLO/Telegram) ⭐ 30,456 | 🐛 689 | 🌐 Java | 📅 2026-11-12
+* [Telegram](https://github.com/DrKLO/Telegram) ⭐ 30,464 | 🐛 692 | 🌐 Java | 📅 2026-11-29
 
   * Telegram is a messaging app with a focus on speed and security. It’s superfast, simple and free. This repo contains the official source code for Telegram App for Android.
 
-* [Signal-Android](https://github.com/WhisperSystems/Signal-Android) ⭐ 29,715 | 🐛 493 | 🌐 Kotlin | 📅 2026-11-23
+* [Signal-Android](https://github.com/WhisperSystems/Signal-Android) ⭐ 29,720 | 🐛 493 | 🌐 Kotlin | 📅 2026-11-23
 
   * Signal is a messaging app for simple private communication with friends.
 
-* [Jetchat](https://github.com/android/compose-samples/tree/master/Jetchat) ⭐ 23,592 | 🐛 10 | 🌐 Kotlin | 📅 2026-11-25
+* [Jetchat](https://github.com/android/compose-samples/tree/master/Jetchat) ⭐ 23,594 | 🐛 10 | 🌐 Kotlin | 📅 2026-11-25
 
   * Jetchat is a sample chat app built with Jetpack Compose.
 
-* [K-9](https://github.com/k9mail/k-9) ⭐ 14,313 | 🐛 1,110 | 🌐 Kotlin | 📅 2026-11-27
+* [K-9](https://github.com/k9mail/k-9) ⭐ 14,320 | 🐛 1,113 | 🌐 Kotlin | 📅 2026-11-27
 
   * K-9 Mail is an open-source email client for Android.
 
-* [Tutanota](https://github.com/tutao/tutanota) ⭐ 8,215 | 🐛 961 | 🌐 TypeScript | 📅 2026-11-27
+* [Tutanota](https://github.com/tutao/tutanota) ⭐ 8,223 | 🐛 962 | 🌐 TypeScript | 📅 2026-11-27
 
   * Tutanota is an email client with a strong focus on security and privacy that lets you encrypt emails on all your devices.
 
-* [FairEmail](https://github.com/M66B/FairEmail/) ⭐ 4,835 | 🐛 3 | 🌐 Java | 📅 2026-11-26
+* [FairEmail](https://github.com/M66B/FairEmail/) ⭐ 4,840 | 🐛 3 | 🌐 Java | 📅 2026-11-29
 
   * An advanced email client for Android
 
-* [Qksms](https://github.com/moezbhatti/qksms) ⭐ 4,595 | 🐛 526 | 🌐 Kotlin | 📅 2023-06-02
+* [Qksms](https://github.com/moezbhatti/qksms) ⭐ 4,596 | 🐛 526 | 🌐 Kotlin | 📅 2023-06-02
 
   * QKSMS is an open source replacement to the stock messaging app on Android. It is currently available on the Google Play Store and on F-Droid
 
-* [Kdeconnect-android](https://github.com/KDE/kdeconnect-android) ⭐ 1,533 | 🐛 0 | 🌐 Kotlin | 📅 2026-11-27
+* [Kdeconnect-android](https://github.com/KDE/kdeconnect-android) ⭐ 1,537 | 🐛 0 | 🌐 Kotlin | 📅 2026-11-29
 
   * Native Android port of the KDE Connect Qt app
 
-* [Proton Mail for Android](https://github.com/ProtonMail/android-mail) ⭐ 1,087 | 🐛 1 | 🌐 Kotlin | 📅 2026-11-24
+* [Proton Mail for Android](https://github.com/ProtonMail/android-mail) ⭐ 1,089 | 🐛 1 | 🌐 Kotlin | 📅 2026-11-24
 
   * ProtonMail Android app
 
@@ -202,7 +202,7 @@
 
   * The official Android app for IRCCloud.com
 
-* [Wire-android](https://github.com/wireapp/wire-android) ⭐ 263 | 🐛 37 | 🌐 Kotlin | 📅 2026-11-28
+* [Wire-android](https://github.com/wireapp/wire-android) ⭐ 264 | 🐛 34 | 🌐 Kotlin | 📅 2026-11-29
 
   * The project in this repository contains the Wire for Android client project.
 
@@ -212,7 +212,7 @@
 
 ### :book: eBook Reader
 
-* [IReader](https://github.com/IReaderorg/IReader) ⭐ 1,007 | 🐛 26 | 🌐 Kotlin | 📅 2026-11-22
+* [IReader](https://github.com/IReaderorg/IReader) ⭐ 1,007 | 🐛 28 | 🌐 Kotlin | 📅 2026-11-22
 
   * IReader is a next-generation e-book reader, 100% open source, highly customizable, and designed for smooth reading and library management.
 
@@ -238,15 +238,15 @@
 
 ### :movie\_camera: Entertainment
 
-* [NewPipe](https://github.com/TeamNewPipe/NewPipe) ⭐ 41,010 | 🐛 1,453 | 🌐 Java | 📅 2026-11-27
+* [NewPipe](https://github.com/TeamNewPipe/NewPipe) ⭐ 41,030 | 🐛 1,455 | 🌐 Java | 📅 2026-11-27
 
   * A libre lightweight streaming front-end for Android.
 
-* [Jetcaster](https://github.com/android/compose-samples/tree/master/Jetcaster) ⭐ 23,592 | 🐛 10 | 🌐 Kotlin | 📅 2026-11-25
+* [Jetcaster](https://github.com/android/compose-samples/tree/master/Jetcaster) ⭐ 23,594 | 🐛 10 | 🌐 Kotlin | 📅 2026-11-25
 
   * Jetcaster is a sample podcast app, built with Jetpack Compose. The goal of the sample is to showcase dynamic theming and full featured architecture.
 
-* [AntennaPod](https://github.com/AntennaPod/AntennaPod) ⭐ 8,376 | 🐛 392 | 🌐 Java | 📅 2026-11-28
+* [AntennaPod](https://github.com/AntennaPod/AntennaPod) ⭐ 8,385 | 🐛 395 | 🌐 Java | 📅 2026-11-29
 
   * This is the official repository of AntennaPod, the easy-to-use, flexible and open-source podcast manager for Android.
 
@@ -300,7 +300,7 @@
 
   * GnuCash Android is a companion expense-tracker application for GnuCash (desktop) designed for Android. It allows you to record transactions on-the-go and later import the data into GnuCash for the desktop.
 
-* [Financius](https://github.com/mvarnagiris/financius) ⭐ 625 | 🐛 108 | 🌐 Java | 📅 2019-05-12
+* [Financius](https://github.com/mvarnagiris/financius) ⭐ 624 | 🐛 108 | 🌐 Java | 📅 2019-05-12
 
   * Financius is a simple application that helps you log and track your expenses and keep an eye on your balance.
 
@@ -334,7 +334,7 @@
 
   * Google Santa Tracker app for Android is an educational and entertaining tradition that brings joy to millions of children (and children at heart) across the world over the December holiday period.
 
-* [Freeciv](https://github.com/freeciv/freeciv) ⭐ 1,639 | 🐛 11 | 🌐 C | 📅 2026-11-28
+* [Freeciv](https://github.com/freeciv/freeciv) ⭐ 1,639 | 🐛 10 | 🌐 C | 📅 2026-11-29
 
   * Freeciv is a Free and Open Source empire-building strategy game inspired by the history of human civilization.
 
@@ -364,7 +364,7 @@
 
   * Android based heart rate monitor which uses the camera and its flash to determine the users heart rate in beats per minute.
 
-* [Petals](https://github.com/LeoColman/Petals) ⭐ 135 | 🐛 20 | 🌐 Kotlin | 📅 2026-11-28
+* [Petals](https://github.com/LeoColman/Petals) ⭐ 135 | 🐛 20 | 🌐 Kotlin | 📅 2026-11-30
 
   * The Open Source app Petals aims to help its users to either quit weed, reduce usage or simply know how much they're using.
 
@@ -382,15 +382,15 @@
 
 ### :books: Libraries
 
-* [RxJava](https://github.com/ReactiveX/RxJava) ⭐ 48,146 | 🐛 11 | 🌐 Java | 📅 2026-11-28
+* [RxJava](https://github.com/ReactiveX/RxJava) ⭐ 48,146 | 🐛 12 | 🌐 Java | 📅 2026-11-28
 
   * RxJava – Reactive Extensions for the JVM – a library for composing asynchronous and event-based programs using observable sequences for the Java VM.
 
-* [Okhttp](https://github.com/square/okhttp/) ⭐ 47,123 | 🐛 128 | 🌐 Kotlin | 📅 2026-11-28
+* [Okhttp](https://github.com/square/okhttp/) ⭐ 47,126 | 🐛 128 | 🌐 Kotlin | 📅 2026-11-29
 
   * Square’s meticulous HTTP client for Java and Kotlin.
 
-* [Retrofit](https://github.com/square/retrofit) ⭐ 43,948 | 🐛 149 | 🌐 Java | 📅 2026-11-28
+* [Retrofit](https://github.com/square/retrofit) ⭐ 43,949 | 🐛 149 | 🌐 Java | 📅 2026-11-28
 
   * A type-safe HTTP client for Android and the JVM
 
@@ -402,11 +402,11 @@
 
   * Render After Effects animations natively on Android and iOS, Web, and React Native
 
-* [Glide](https://github.com/bumptech/glide) ⭐ 35,001 | 🐛 697 | 🌐 Java | 📅 2026-11-26
+* [Glide](https://github.com/bumptech/glide) ⭐ 34,998 | 🐛 698 | 🌐 Java | 📅 2026-11-26
 
   * An image loading and caching library for Android focused on smooth scrolling
 
-* [Zxing](https://github.com/zxing/zxing) ⭐ 34,300 | 🐛 0 | 🌐 Java | 📅 2026-11-28
+* [Zxing](https://github.com/zxing/zxing) ⭐ 34,370 | 🐛 0 | 🌐 Java | 📅 2026-11-28
 
   * ZXing ("Zebra Crossing") barcode scanning library for Java, Android
 
@@ -418,23 +418,23 @@
 
   * Event bus for Android and Java that simplifies communication between Activities, Fragments, Threads, Services, etc. Less code, better quality.
 
-* [Gson](https://github.com/google/gson) ⭐ 24,239 | 🐛 331 | 🌐 Java | 📅 2026-11-28
+* [Gson](https://github.com/google/gson) ⭐ 24,238 | 🐛 334 | 🌐 Java | 📅 2026-11-28
 
   * A Java serialization/deserialization library to convert Java Objects into JSON and back
 
-* [ExoPlayer](https://github.com/google/ExoPlayer) ⭐ 21,936 | 🐛 627 | 🌐 Java | 📅 2025-12-23
+* [ExoPlayer](https://github.com/google/ExoPlayer) ⭐ 21,935 | 🐛 627 | 🌐 Java | 📅 2025-12-23
 
   * ExoPlayer is an application level media player for Android. It provides an alternative to Android’s MediaPlayer API for playing audio and video both locally and over the Internet. ExoPlayer supports features not currently supported by Android’s MediaPlayer API, including DASH and SmoothStreaming adaptive playbacks.
 
-* [Picasso](https://github.com/square/picasso) ⭐ 18,750 | 🐛 211 | 🌐 Kotlin | 📅 2024-11-06
+* [Picasso](https://github.com/square/picasso) ⭐ 18,751 | 🐛 211 | 🌐 Kotlin | 📅 2024-11-06
 
   * A powerful image downloading and caching library for Android
 
-* [Dagger](https://github.com/google/dagger) ⭐ 17,688 | 🐛 370 | 🌐 Java | 📅 2026-11-27
+* [Dagger](https://github.com/google/dagger) ⭐ 17,690 | 🐛 370 | 🌐 Java | 📅 2026-11-27
 
   * A fast dependency injector for Android and Java.
 
-* [Logger](https://github.com/orhanobut/logger) ⭐ 13,824 | 🐛 81 | 🌐 Kotlin | 📅 2026-10-03
+* [Logger](https://github.com/orhanobut/logger) ⭐ 13,823 | 🐛 81 | 🌐 Kotlin | 📅 2026-10-03
 
   * Simple, pretty and powerful logger for android
 
@@ -442,11 +442,11 @@
 
   * A library for debugging android databases and shared preferences - Make Debugging Great Again
 
-* [Accompanist](https://github.com/chrisbanes/accompanist) ⭐ 7,849 | 🐛 18 | 🌐 Kotlin | 📅 2025-08-18
+* [Accompanist](https://github.com/chrisbanes/accompanist) ⭐ 7,853 | 🐛 18 | 🌐 Kotlin | 📅 2025-08-18
 
   * Accompanist is a group of libraries that contains some utilities which I've found myself copying around projects which use Jetpack Compose.
 
-* [Junit5](https://github.com/junit-team/junit5/) ⭐ 7,064 | 🐛 107 | 🌐 Java | 📅 2026-11-28
+* [Junit5](https://github.com/junit-team/junit5/) ⭐ 7,064 | 🐛 107 | 🌐 Java | 📅 2026-11-29
 
   * This repository is the home of the next generation of JUnit, JUnit 5.
 
@@ -454,11 +454,11 @@
 
   * The usual Toast, but with steroids
 
-* [PreviewSeekBar](https://github.com/rubensousa/PreviewSeekBar) ⭐ 3,452 | 🐛 10 | 🌐 Java | 📅 2024-01-10
+* [PreviewSeekBar](https://github.com/rubensousa/PreviewSeekBar) ⭐ 3,451 | 🐛 10 | 🌐 Java | 📅 2024-01-10
 
   * A SeekBar suited for showing a preview of something. As seen in Google Play Movies.
 
-* [MotionToast](https://github.com/Spikeysanju/MotionToast) ⭐ 1,536 | 🐛 32 | 🌐 Kotlin | 📅 2024-04-29
+* [MotionToast](https://github.com/Spikeysanju/MotionToast) ⭐ 1,537 | 🐛 32 | 🌐 Kotlin | 📅 2024-04-29
 
   * A Beautiful Multipurpose Motion Toast Library in Android using Kotlin heart\_eyes
 
@@ -488,7 +488,7 @@
 
 ### :art: Misc
 
-* [Jetsurvey](https://github.com/android/compose-samples/tree/master/Jetsurvey) ⭐ 23,592 | 🐛 10 | 🌐 Kotlin | 📅 2026-11-25
+* [Jetsurvey](https://github.com/android/compose-samples/tree/master/Jetsurvey) ⭐ 23,594 | 🐛 10 | 🌐 Kotlin | 📅 2026-11-25
 
   * Jetsurvey is a sample survey app, built with Jetpack Compose. The goal of the sample is to showcase text input, validation and state capabilities of Compose.
 
@@ -504,11 +504,11 @@
 
   * A sample audio app for Android
 
-* [Pokedex](https://github.com/skydoves/Pokedex) ⭐ 8,394 | 🐛 26 | 🌐 Kotlin | 📅 2026-11-28
+* [Pokedex](https://github.com/skydoves/Pokedex) ⭐ 8,393 | 🐛 26 | 🌐 Kotlin | 📅 2026-11-28
 
   * Android Pokedex using Dagger Hilt, Motion, Coroutines, Flow, Jetpack (Room, ViewModel, LiveData) based on MVVM architecture.
 
-* [Duckduckgo](https://github.com/duckduckgo/android) ⭐ 4,925 | 🐛 229 | 🌐 Kotlin | 📅 2026-11-28
+* [Duckduckgo](https://github.com/duckduckgo/android) ⭐ 4,928 | 🐛 229 | 🌐 Kotlin | 📅 2026-11-29
 
   * DuckDuckGo Android App
 
@@ -516,7 +516,7 @@
 
   * LeafPic is a fluid, material-designed alternative gallery, it also is ad-free and open source under GPLv3 license. It doesn't miss any of the main features of a stock gallery, and we also have plans to add more useful features.
 
-* [Android-wikipedia](https://github.com/wikimedia/apps-android-wikipedia) ⭐ 3,081 | 🐛 52 | 🌐 Kotlin | 📅 2026-11-26
+* [Android-wikipedia](https://github.com/wikimedia/apps-android-wikipedia) ⭐ 3,082 | 🐛 52 | 🌐 Kotlin | 📅 2026-11-26
 
   * The official Wikipedia app for Android!
 
@@ -570,11 +570,11 @@
 
 ### :newspaper: News
 
-* [JetNews](https://github.com/android/compose-samples/tree/master/JetNews) ⭐ 23,592 | 🐛 10 | 🌐 Kotlin | 📅 2026-11-25
+* [JetNews](https://github.com/android/compose-samples/tree/master/JetNews) ⭐ 23,594 | 🐛 10 | 🌐 Kotlin | 📅 2026-11-25
 
   * Jetnews is a sample news reading app, built with Jetpack Compose. The goal of the sample is to showcase the current UI capabilities of Compose.
 
-* [Materialistic](https://github.com/hidroh/materialistic) ⭐ 2,329 | 🐛 432 | 🌐 Java | 📅 2024-05-08
+* [Materialistic](https://github.com/hidroh/materialistic) ⭐ 2,330 | 🐛 432 | 🌐 Java | 📅 2024-05-08
 
   * A material-design Hacker News Android reader
 
@@ -612,27 +612,27 @@
 
 ### :rocket: Productivity
 
-* [Joplin](https://github.com/laurent22/joplin) ⭐ 57,400 | 🐛 668 | 🌐 TypeScript | 📅 2026-11-28
+* [Joplin](https://github.com/laurent22/joplin) ⭐ 57,421 | 🐛 668 | 🌐 TypeScript | 📅 2026-11-29
 
   * Joplin - an open source note taking and to-do application with synchronization capabilities for Windows, macOS, Linux, Android and iOS.
 
-* [uhabits](https://github.com/iSoron/uhabits) ⭐ 10,465 | 🐛 25 | 🌐 Kotlin | 📅 2026-10-22
+* [uhabits](https://github.com/iSoron/uhabits) ⭐ 10,467 | 🐛 25 | 🌐 Kotlin | 📅 2026-10-22
 
   * It is an mobile app that helps you create and maintain good habits, allowing you to achieve your long-term goals. Detailed graphs and statistics show you how your habits improved over time. It is completely ad-free and open source.
 
-* [AmazeFileManager](https://github.com/TeamAmaze/AmazeFileManager) ⭐ 6,487 | 🐛 648 | 🌐 Kotlin | 📅 2026-11-27
+* [AmazeFileManager](https://github.com/TeamAmaze/AmazeFileManager) ⭐ 6,489 | 🐛 646 | 🌐 Kotlin | 📅 2026-11-29
 
   * Material design file manager for Android
 
-* [Owncloud - Android](https://github.com/owncloud/android) ⭐ 4,175 | 🐛 210 | 🌐 Kotlin | 📅 2026-11-27
+* [Owncloud - Android](https://github.com/owncloud/android) ⭐ 4,176 | 🐛 211 | 🌐 Kotlin | 📅 2026-11-29
 
   * The ownCloud Android App
 
-* [Omni-Notes](https://github.com/federicoiosue/Omni-Notes) ⭐ 2,810 | 🐛 206 | 🌐 Java | 📅 2026-11-06
+* [Omni-Notes](https://github.com/federicoiosue/Omni-Notes) ⭐ 2,812 | 🐛 207 | 🌐 Java | 📅 2026-11-06
 
   * Open source note-taking application for Android
 
-* [Etar](https://github.com/Etar-Group/Etar-Calendar/) ⭐ 2,642 | 🐛 399 | 🌐 Java | 📅 2026-11-25
+* [Etar](https://github.com/Etar-Group/Etar-Calendar/) ⭐ 2,643 | 🐛 399 | 🌐 Java | 📅 2026-11-29
 
   * An enhanced fork of the AOSP calendar app
 
@@ -664,7 +664,7 @@
 
   * A jetpack compose clone of Android 10 Calculator UI
 
-* [HabitBuilder](https://github.com/ofalvai/HabitBuilder) ⭐ 293 | 🐛 41 | 🌐 Kotlin | 📅 2026-11-20
+* [HabitBuilder](https://github.com/ofalvai/HabitBuilder) ⭐ 294 | 🐛 41 | 🌐 Kotlin | 📅 2026-11-20
 
   * A simple and clean app with the right tools to keep track of habits and understand progress.
 
@@ -699,7 +699,7 @@
 
 ### :hammer\_and\_wrench: Tools
 
-* [KDEConnect](https://github.com/KDE/kdeconnect-android) ⭐ 1,533 | 🐛 0 | 🌐 Kotlin | 📅 2026-11-27
+* [KDEConnect](https://github.com/KDE/kdeconnect-android) ⭐ 1,537 | 🐛 0 | 🌐 Kotlin | 📅 2026-11-29
 
   * KDE Connect is a multi-platform app that allows your devices to communicate (eg: your phone and your computer).
 
@@ -715,7 +715,7 @@
 
   * Wally is a fast and efficient wallpaper application for Android
 
-* [Red-moon](https://github.com/LibreShift/red-moon) ⭐ 744 | 🐛 66 | 🌐 Kotlin | 📅 2026-05-18
+* [Red-moon](https://github.com/LibreShift/red-moon) ⭐ 745 | 🐛 66 | 🌐 Kotlin | 📅 2026-05-18
 
   * Android screen filter app for night time phone use.
 
@@ -751,19 +751,19 @@
 
 ### :gear: Utilities
 
-* [Bitwarden](https://github.com/bitwarden/android) ⭐ 9,710 | 🐛 195 | 🌐 Kotlin | 📅 2026-11-29
+* [Bitwarden](https://github.com/bitwarden/android) ⭐ 9,715 | 🐛 195 | 🌐 Kotlin | 📅 2026-11-29
 
   * Password management solution for individuals, teams, and business organizations written in C# with Xamarin Android, Xamarin iOS, and Xamarin Forms.
 
-* [Simple-Calendar](https://github.com/SimpleMobileTools/Simple-Calendar) ⭐ 3,652 | 🐛 307 | 🌐 Kotlin | 📅 2024-06-26
+* [Simple-Calendar](https://github.com/SimpleMobileTools/Simple-Calendar) ⭐ 3,651 | 🐛 307 | 🌐 Kotlin | 📅 2024-06-26
 
   * A simple calendar with events, customizable widgets and no ads.
 
-* [Authpass](https://github.com/authpass/authpass) ⭐ 2,817 | 🐛 178 | 🌐 Dart | 📅 2026-11-21
+* [Authpass](https://github.com/authpass/authpass) ⭐ 2,816 | 🐛 176 | 🌐 Dart | 📅 2026-11-29
 
   * AuthPass - Password Manager based on Flutter for all platforms. Keepass 2.x (kdbx 3.x) compatible.
 
-* [Images-to-PDF](https://github.com/Swati4star/Images-to-PDF) ⭐ 1,335 | 🐛 97 | 🌐 Java | 📅 2026-01-08
+* [Images-to-PDF](https://github.com/Swati4star/Images-to-PDF) ⭐ 1,334 | 🐛 97 | 🌐 Java | 📅 2026-01-08
 
   * An app to convert images to PDF file!
 
@@ -775,7 +775,7 @@
 
   * Stitch your photos together vertically or horizontally easily!
 
-* [KeyPass](https://github.com/yogeshpaliyal/KeyPass) ⭐ 788 | 🐛 32 | 🌐 Kotlin | 📅 2026-11-20
+* [KeyPass](https://github.com/yogeshpaliyal/KeyPass) ⭐ 789 | 🐛 32 | 🌐 Kotlin | 📅 2026-11-20
 
   * Offline Password manager for android, build in compose and material you, support backup encrypted database, etc.
 
@@ -854,4 +854,4 @@ See [CONTRIBUTING.md](https://github.com/binaryshrey/Awesome-Android-Open-Source
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
